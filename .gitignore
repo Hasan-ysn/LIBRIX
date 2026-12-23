@@ -1,0 +1,36 @@
+# Generated files and private workspace data
+out/
+build/
+target/
+data/
+data-*/
+*.class
+*.jar
+*.exe
+*.zip
+*.bak
+*.tmp
+*.log
+
+# Local IDE settings and operating system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local application credentials and optional configuration
+account.properties
+account.txt
+*.jks
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+*.account
+theme.txt
+covers/
+library.xml
+sample-library.xml

@@ -1,0 +1,9 @@
+Member added: Member ID: 1, Name: John Doe
+Member added: Member ID: 2, Name: Jane Smith
+Item added: Item ID: 1, Title: The Great Gatsby, Available: true, Author: F. Scott Fitzgerald
+Item added: Item ID: 2, Title: National Geographic, Available: true, Issue Date: July 2023
+Item borrowed: The Great Gatsby
+Item returned: The Great Gatsby
+Library Items:
+Item ID: 1, Title: The Great Gatsby, Available: true, Author: F. Scott Fitzgerald
+Item ID: 2, Title: National Geographic, Available: true, Issue Date: July 2023
