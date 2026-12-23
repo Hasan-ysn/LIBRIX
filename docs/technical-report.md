@@ -6,7 +6,7 @@ Technical project report — V1.3
 
 ## Executive summary
 
-LIBRIX is a local Java application for registering library materials and members, managing loans, and reviewing borrowing activity. It began as the required CSC310/CSC310L console implementation and evolved through persistent domain storage, a graphical desktop workspace and additional lending features. The final source version, V1.3, retains the original academic program while adding XML snapshots, loan ownership and due dates, search, local sign-in, visual reports, recommendations, ratings and late-fee calculations. It was compiled and tested on Windows 11 with JDK 25.0.2. The V1.3 regression suite passed 424 automated checks, the nine-line console output matched the expected fixture, and the Windows Swing workflow test passed. A previously built portable Windows executable was also extracted and launched from its bundled Java runtime.
+LIBRIX is a local Java application for registering library materials and members, managing loans, and reviewing borrowing activity. It began as the required CSC310/CSC310L console implementation and evolved through persistent domain storage, a graphical desktop workspace and additional lending features. The final source version, V1.3, retains the original academic program while adding XML snapshots, loan ownership and due dates, search, local sign-in, visual reports, recommendations, ratings and late-fee calculations. It was compiled and tested on Windows 11 with JDK 25.0.2. The V1.3 regression suite passed 424 automated checks, the nine-line console output matched the expected fixture, and the Windows Swing workflow test passed. A historical runtime-bundled Windows executable was also launch-tested. The published lightweight V1.3 release uses a source-controlled launcher and an installed JDK 25 or newer.
 
 ## Background and requirements
 
@@ -18,7 +18,7 @@ The core implementation goals were to demonstrate encapsulation, inheritance, po
 
 The code is standard Java with JDK 25. Swing and AWT provide desktop controls and custom component styling. Java standard-library XML, security, file I/O, time and image facilities provide the domain persistence and local supporting services. PowerShell is supplied as a source launch entry point. IntelliJ was used during development. There are no third-party Java runtime dependencies and the Swing application requires a graphical desktop.
 
-The Windows portable package includes a Java runtime and starts from its own executable. Normal source builds require a JDK, while the executable package supplies the runtime needed for launch. Catalog records and preferences are local files. The sample workspace initializes independently with fictional members, book titles and cover art drawn by Java code.
+The published Windows executable package and normal source builds require JDK 25 or newer. A separately preserved historical portable archive included a trimmed Java runtime and could start without an installed Java runtime. Catalog records and preferences are local files. The sample workspace initializes independently with fictional members, book titles and cover art drawn by Java code.
 
 ## V1.0: Academic system design
 
@@ -66,7 +66,7 @@ Loan invariants and historical snapshots are distinct from the GUI. This permits
 
 The source is compiled using the JDK 25 command-line compiler with UTF-8 encoding and lint diagnostics. `library.Demo` runs the console entry point and `library.ui.LibrixApp` starts the desktop application. The supplied PowerShell script compiles and runs the desktop entry point. Each historical version is an independent source snapshot with the same package names and must be built separately.
 
-The existing V1.3 portable archive includes a Windows executable, the JAR, a trimmed Java runtime with its legal notices and start instructions. Launching the archive from a different working directory with isolated local app data and Java excluded from PATH confirmed that the bundled runtime creates the LIBRIX window. In the portfolio verification, all 62 V1.3 application class entries inside the JAR matched the corresponding fresh-build class files byte for byte. The native launcher is unsigned, and its original source and the supplementary Java launcher source were absent from the retained source folders. The archive's specific hash and packaging limitations are recorded in the build guide.
+The historical V1.3 portable archive includes a Windows executable, the JAR, a trimmed Java runtime with its legal notices and start instructions. Launching the archive from a different working directory with isolated local app data and Java excluded from PATH confirmed that the bundled runtime creates the LIBRIX window. In the portfolio verification, all 62 V1.3 application class entries inside the JAR matched the corresponding fresh-build class files byte for byte. The native launcher is unsigned, and its original source and the supplementary Java launcher source were absent from the retained source folders. The archive's specific hash and packaging limitations are recorded in the build guide. For public distribution, a fresh lightweight package was assembled using source-controlled C# launcher and PowerShell packaging scripts. It contains the tested application JAR, launcher, source and build instructions. All 62 application classes matched the verified build. The extracted executable launched using both JAVA_HOME and PATH with isolated account data. The published v1.3.0 ZIP requires an installed JDK 25 or newer, and its public download matched the locally verified SHA-256 checksum.
 
 ## Testing and results
 
@@ -97,7 +97,7 @@ LIBRIX is a local, single-writer application. It does not synchronize between us
 
 ## Future development
 
-Potential future work includes reproducible source-controlled Windows launcher packaging, additional platform build validation, improved migration of cover namespaces and independent accessibility evaluation. A transactional storage backend would be needed for robust concurrent access. Any future implementation should preserve the original V1.0 demonstration and the verified behavior of the current domain service. The reservation waiting list was removed from the V1.3 scope.
+Potential future work includes signed Windows launcher distribution, additional platform build validation, improved migration of cover namespaces and independent accessibility evaluation. A transactional storage backend would be needed for robust concurrent access. Any future implementation should preserve the original V1.0 demonstration and the verified behavior of the current domain service. The reservation waiting list was removed from the V1.3 scope.
 
 ## Conclusion
 
