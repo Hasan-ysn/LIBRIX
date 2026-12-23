@@ -2,7 +2,7 @@
 
 LIBRIX is a local Java desktop application for managing a library's collection, members and lending history. It emerged from a CSC310/CSC310L object-oriented programming project and expanded from a seven-class console application into a Swing workspace with XML persistence, policy-based lending and interactive reporting.
 
-**Current source version:** V1.3 (implemented and tested) · **Java:** JDK 25 · **Desktop:** Java Swing · **Storage:** XML · **Distribution:** Windows portable package
+**Current source version:** V1.3 (implemented and tested) · **Java:** JDK 25 · **Desktop:** Java Swing · **Storage:** XML · **Distribution:** Windows executable (requires JDK 25+)
 
 ![LIBRIX V1.3 catalog with a fictional sample collection](assets/screenshots/sample-catalog.png)
 
@@ -28,6 +28,10 @@ The program uses the JDK's Swing and AWT classes with custom component styling. 
 
 Screenshots are direct captures of the running V1.3 Swing application during its automated Windows smoke test. The data is fictional or created for testing.
 
+## Download for Windows
+
+[Download LIBRIX v1.3.0](https://github.com/Hasan-ysn/LIBRIX/releases/tag/v1.3.0). Install JDK 25 or newer, extract `LIBRIX-1.3-Windows-JDK25.zip`, and open `LIBRIX.exe`. Set `JAVA_HOME` to the JDK installation or add its `bin` directory to `PATH`. The lightweight ZIP requires an installed Java runtime. The launcher is unsigned.
+
 ## Run from source
 
 Install JDK 25, ensure `JAVA_HOME` refers to that JDK, and open PowerShell in the repository root.
@@ -44,7 +48,7 @@ The script compiles the source and opens Swing. An optional `-DataDirectory` par
 
 Create a librarian account at first launch. A new workspace is seeded with a sample collection to demonstrate the interface. Open **Settings** to manage the active XML file, open the sample library or update lending preferences. Save catalog and loan changes explicitly before quitting.
 
-For manual compilation, testing and the console demo, see the [build and verification guide](docs/build-and-test.md). A lightweight Windows executable package using an installed JDK 25 is available as a verified release candidate. The original runtime-bundled archive was also launch-tested on Windows 11. See [Windows packaging](packaging/windows/README.md) for reproducible launcher and JAR build instructions.
+For manual compilation, testing and the console demo, see the [build and verification guide](docs/build-and-test.md). The published lightweight Windows executable was launch-tested on Windows 11 with JDK 25, and its public download matches the original verified package. The historical runtime-bundled archive was also launch-tested. See [Windows packaging](packaging/windows/README.md) for reproducible launcher and JAR build instructions.
 
 ## Engineering design
 
