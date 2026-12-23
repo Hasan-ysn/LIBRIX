@@ -88,3 +88,7 @@ LIBRIX is a single-workspace, local application. XML records remain unencrypted.
 - [Version history](CHANGELOG.md)
 
 Developed by **Hasan Yassin**, Computer Engineering student, as a Java academic project with extended engineering features. Development was AI-assisted under instructor-approved coursework arrangements.
+
+## License
+
+Project-owned source code is available under the [MIT License](LICENSE). Third-party components and dependencies retain their respective licenses.
