@@ -78,7 +78,7 @@ The original V1.3 portable archive contains the executable, application JAR, bun
 
 The existing archive was reviewed for embedded application data and unsafe archive paths, and successfully started from a different working directory with isolated local app data and Java excluded from PATH. The launched window came from the bundled `javaw.exe`. All 62 application class entries match the independently compiled V1.3 source byte for byte. The Windows launcher is unsigned. The original release's native launcher and supplementary `PortableLauncher` sources were not present in the saved project source snapshots, so the exact release binary is not reproducibly buildable from the staged root alone. Its launch does not establish compatibility with other Windows versions.
 
-If this archive is approved for distribution, use its SHA-256 digest to check the download:
+The historical runtime-bundled archive is preserved privately. Its verified SHA-256 digest is:
 
 ```text
 C2AE674EAD3CAF7344041F9FB3AEB1C4C98956A8B4258D856D798A1AE1ECC5F3
@@ -88,4 +88,6 @@ C2AE674EAD3CAF7344041F9FB3AEB1C4C98956A8B4258D856D798A1AE1ECC5F3
 
 The source-controlled [Windows packaging scripts](../packaging/windows/README.md) compile a small GUI launcher and the V1.3 application JAR. The resulting ZIP requires an installed JDK 25 or newer. It includes the launcher source, build script, MIT license and start instructions without bundling Java. The extracted package was successfully launched from a path containing spaces using both `JAVA_HOME` and `PATH` with isolated local account data. All 62 application classes match the earlier verified V1.3 build. The launcher is unsigned.
 
-SHA-256 of the verified lightweight release candidate: `999564CDD70B29E98C6822D4CEE864C8691DE7E157ACD5E196DE3C943A6053BA`.
+[Download the published lightweight Windows release v1.3.0](https://github.com/Hasan-ysn/LIBRIX/releases/tag/v1.3.0). The public asset matches the verified package.
+
+SHA-256 of the verified lightweight release: `999564CDD70B29E98C6822D4CEE864C8691DE7E157ACD5E196DE3C943A6053BA`.
