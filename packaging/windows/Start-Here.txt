@@ -1,0 +1,14 @@
+LIBRIX 1.3 for Windows — lightweight release
+
+REQUIREMENT: Install JDK 25 or newer. Set JAVA_HOME to the JDK installation,
+or add the JDK bin directory to your PATH. A Java runtime is not bundled.
+
+1. Extract the complete ZIP and open the LIBRIX folder.
+2. Double-click LIBRIX.exe.
+3. Create a local librarian account or sign in.
+4. Use Save to persist library changes.
+
+Your account, preferences and library data are stored under
+%LOCALAPPDATA%\LIBRIX by default. Keep the app directory beside LIBRIX.exe.
+The launcher is unsigned. It was tested on Windows 11 with OpenJDK 25.0.2.
+Source and build instructions for the launcher are in the packaging folder.

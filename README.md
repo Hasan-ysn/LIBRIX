@@ -44,7 +44,7 @@ The script compiles the source and opens Swing. An optional `-DataDirectory` par
 
 Create a librarian account at first launch. A new workspace is seeded with a sample collection to demonstrate the interface. Open **Settings** to manage the active XML file, open the sample library or update lending preferences. Save catalog and loan changes explicitly before quitting.
 
-For manual compilation, testing and the console demo, see the [build and verification guide](docs/build-and-test.md). The original portable Windows ZIP has been launch-tested on Windows 11. Release publication is pending portfolio approval.
+For manual compilation, testing and the console demo, see the [build and verification guide](docs/build-and-test.md). A lightweight Windows executable package using an installed JDK 25 is available as a verified release candidate. The original runtime-bundled archive was also launch-tested on Windows 11. See [Windows packaging](packaging/windows/README.md) for reproducible launcher and JAR build instructions.
 
 ## Engineering design
 

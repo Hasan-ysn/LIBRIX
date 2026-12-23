@@ -83,3 +83,9 @@ If this archive is approved for distribution, use its SHA-256 digest to check th
 ```text
 C2AE674EAD3CAF7344041F9FB3AEB1C4C98956A8B4258D856D798A1AE1ECC5F3
 ```
+
+## Lightweight Windows executable
+
+The source-controlled [Windows packaging scripts](../packaging/windows/README.md) compile a small GUI launcher and the V1.3 application JAR. The resulting ZIP requires an installed JDK 25 or newer. It includes the launcher source, build script, MIT license and start instructions without bundling Java. The extracted package was successfully launched from a path containing spaces using both `JAVA_HOME` and `PATH` with isolated local account data. All 62 application classes match the earlier verified V1.3 build. The launcher is unsigned.
+
+SHA-256 of the verified lightweight release candidate: `999564CDD70B29E98C6822D4CEE864C8691DE7E157ACD5E196DE3C943A6053BA`.
